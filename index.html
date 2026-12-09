@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breluna Projects – Projekty dotažené do konce</title>
+<meta name="description" content="Breluna Projects plánuje, řídí a dotahuje projekty – s jasným rozsahem, srozumitelným harmonogramem a jedním odpovědným partnerem.">
+<meta property="og:title" content="Breluna Projects – Projekty dotažené do konce">
+<meta property="og:description" content="Plánování a řízení projektů od zadání po předání.">
+<meta property="og:url" content="https://brelunaprojects.eu/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F4F6F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231F6F50'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --papir: #F4F6F2;
+    --inkoust: #1B2420;
+    --borovice: #1F6F50;
+    --mech: #DCE5DD;
+    --sediva: #56625B;
+    --pismo: Optima, "Candara", "Segoe UI", "Noto Sans", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--papir); color: var(--inkoust); font: 400 1.125rem/1.7 var(--pismo); }
+  main, header, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; }
+  a { color: var(--borovice); text-underline-offset: .2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid var(--borovice); outline-offset: 3px; }
+  h1, h2 { font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin: 0; }
+  p { margin: 0 0 1em; }
+
+  [data-zentrale]:empty { display: none; }
+  .radek:not(:has([data-zentrale]:not(:empty))) { display: none; }
+
+  header { padding-top: 2.5rem; display: flex; align-items: baseline; justify-content: space-between; }
+  .znacka { font-weight: 600; text-decoration: none; color: var(--inkoust); letter-spacing: .02em; }
+  .znacka::before { content: ""; display: inline-block; width: .6em; height: .6em; border-radius: 50%; background: var(--borovice); margin-right: .5em; }
+  header a:last-child { font-size: 1rem; }
+
+  .uvod { padding: clamp(4rem, 14vh, 8rem) 0 3rem; }
+  h1 { font-size: clamp(2.3rem, 6vw, 3.4rem); max-width: 16ch; }
+  .uvod p { margin-top: 1.5rem; color: var(--sediva); font-size: 1.2rem; max-width: 34rem; }
+
+  section { padding: 3rem 0; border-top: 1px solid var(--mech); }
+  h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
+  dl { margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0 0 1.25rem; color: var(--sediva); }
+
+  ol.postup { margin: 0; padding-left: 1.3rem; }
+  ol.postup li { padding-left: .4rem; margin-bottom: .9rem; }
+  ol.postup li::marker { color: var(--borovice); font-weight: 600; }
+  ol.postup strong { font-weight: 600; }
+
+  .kontakt address { font-style: normal; color: var(--sediva); }
+  .radek { display: block; }
+  .kontakt .mail { font-size: 1.35rem; font-weight: 600; }
+
+  footer { padding-top: 2rem; padding-bottom: 3rem; border-top: 1px solid var(--mech); margin-top: 2rem; display: flex; justify-content: space-between; font-size: .95rem; color: var(--sediva); }
+</style>
+</head>
+<body>
+<header>
+  <a class="znacka" href="#">Breluna Projects</a>
+  <a href="#kontakt">Kontakt</a>
+</header>
+
+<main>
+  <div class="uvod">
+    <h1>Projekty, které se dotáhnou do konce.</h1>
+    <p>Pomáháme firmám naplánovat projekt, udržet ho v rozsahu a dovést ho až k předání – bez zbytečných porad a nejasných odpovědností.</p>
+  </div>
+
+  <section aria-labelledby="co-delame">
+    <h2 id="co-delame">Co pro vás uděláme</h2>
+    <dl>
+      <dt>Zadání a rozsah</dt>
+      <dd>Společně sepíšeme, co má projekt přinést, co do něj patří a co už ne.</dd>
+      <dt>Harmonogram</dt>
+      <dd>Rozdělíme práci na zvládnutelné kroky s reálnými termíny.</dd>
+      <dt>Řízení a koordinace</dt>
+      <dd>Hlídáme postup, svoláváme jen potřebné schůzky a včas upozorníme na rizika.</dd>
+      <dt>Předání</dt>
+      <dd>Projekt uzavřeme tak, aby výsledek fungoval i po našem odchodu.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="postup">
+    <h2 id="postup">Jak postupujeme</h2>
+    <ol class="postup">
+      <li><strong>Úvodní rozhovor.</strong> Zjistíme, kde projekt stojí a co od něj očekáváte.</li>
+      <li><strong>Plán.</strong> Dostanete přehledný plán s rozsahem, kroky a termíny.</li>
+      <li><strong>Realizace.</strong> Projekt vedeme a pravidelně vás informujeme o stavu.</li>
+      <li><strong>Uzavření.</strong> Předáme výsledky a shrneme, co se osvědčilo.</li>
+    </ol>
+  </section>
+
+  <section class="kontakt" id="kontakt" aria-labelledby="kontakt-titulek">
+    <h2 id="kontakt-titulek">Kontakt</h2>
+    <p>Popište nám krátce svůj projekt. Odpovíme e-mailem.</p>
+    <p><a class="mail" data-zentrale="email" href="mailto:projekty@brelunaprojects.eu">projekty@brelunaprojects.eu</a></p>
+    <address>
+      <span class="radek"><span data-zentrale="firma">Breluna Projects</span></span>
+      <span class="radek"><span data-zentrale="ansprechpartner"></span></span>
+      <span class="radek"><span data-zentrale="adresse"></span></span>
+      <span class="radek"><span data-zentrale="stadt"></span></span>
+      <span class="radek"><span data-zentrale="land"></span></span>
+    </address>
+  </section>
+</main>
+
+<footer>
+  <span><span data-zentrale="firma">Breluna Projects</span></span>
+  <a href="/impressum.html">Právní informace</a>
+</footer>
+</body>
+</html>
